@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio Técnico Especializado | Reparación de Celulares</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuente moderna desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Clash<span>Celulares</span> </a>
+            <nav class="nav-links">
+                <a href="#servicios">Servicios</a>
+                
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a href="https://wa.me/5493585167341?text=Hola!%20Quiero%20pedir%20presupuesto%20para%20reparar%20mi%20celular" target="_blank" class="btn-primary">
+                <i class="fab fa-whatsapp"></i> Cotizar Ahora
+            </a>
+        </div>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL (HERO) -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">Diagnóstico sin cargo • Repuestos Originales</span>
+                <h1>Te devolvemos tu celular <span>en el mismo día.</span></h1>
+                <p>Especialistas en cambios de módulo, baterías, pines de carga y micro-soldadura en placa para iPhone, Samsung, Motorola y Xiaomi.</p>
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn-primary">Ver Servicios</a>
+                    <a href="#contacto" class="btn-secondary">Ubicación y Horarios</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="status-box">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Taller Preparado</h3>
+                    <p>Equipamiento de precisión y programación de True Tone / Batería.</p>
+                    <ul class="check-list">
+                    
+                        <li><i class="fas fa-check"></i> Garantía por dos meses</li>
+                        <li><i class="fas fa-check"></i> Cuidado total de tus datos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones rápidas y garantizadas para las fallas más comunes y complejas.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-mobile-screen"></i></div>
+                    <h3>Cambio de Módulo / Pantalla</h3>
+                    <p>Pantallas OLED e Incell de máxima calidad. Mantenemos la sensibilidad táctil y el brillo original.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-battery-three-quarters"></i></div>
+                    <h3>Cambio de Batería</h3>
+                    <p>Recuperá la autonomía de fábrica con baterías certificadas de ciclo cero y lectura de salud.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-plug"></i></div>
+                    <h3>Pin y Flex de Carga</h3>
+                    <p>¿No carga o hace falso contacto? Limpieza profunda o reemplazo completo de placa de carga.</p>
+                </div>
+
+                
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-camera"></i></div>
+                    <h3>Cámaras y Cristales</h3>
+                    <p>Reemplazo de lentes traseros rotos, cámaras desenfocadas y tapas traseras quebradas.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-screwdriver-wrench"></i></div>
+                    <h3>Micro-Soldadura</h3>
+                    <p>Reparación avanzada a nivel componente en placas madre, Face ID, señal y cortocircuitos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="producto-destacado">
+  <div class="tarjeta-celular">
+    <div class="imagen-contenedor">
+      <!-- Reemplaza la URL con la foto real de tu Moto G06 -->
+      <img src="imagen moto.png" alt="Celular Motorola Moto G06">
+      <span class="etiqueta">Disponible</span>
+    </div>
+    
+    <div class="info-celular">
+      <h2>Motorola Moto G06</h2>
+      <p class="descripcion">Excelente estado / Nuevo en caja. Listo para usar con cualquier compañía.</p>
+      
+      <ul class="caracteristicas">
+        <li>📱 Pantalla amplia HD+</li>
+        <li>🔋 Batería de larga duración</li>
+        <li>📸 Cámara principal de alta resolución</li>
+      </ul>
+
+      <div class="precio-contenedor">
+        <span class="precio">$299.000</span>
+      </div>
+
+      
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container contact-box">
+            <div>
+                <h2>¿Tenés un equipo para revisar?</h2>
+                <p>Escribime por WhatsApp indicándome la <strong>marca, modelo y falla</strong> para darte un presupuesto al instante.</p>
+                <div class="contact-info">
+                    <p><i class="fas fa-location-dot"></i> Direccion: Avellaneda 521, Alcira Gigena </p>
+                    <p><i class="fas fa-clock"></i> Horarios: Lunes a Viernes, Mañana 9:00hs a 13:00hs, Tarde 17:00hs a 21:00hs </p>
+                </div>
+            </div>
+            <div class="contact-action">
+                <a href="https://wa.me/+5493585167341?text=Hola!%20Tengo%20una%20consulta%20por%20una%20reparaci%C3%B3n" target="_blank" class="btn-whatsapp-large">
+                    <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 ClashCelulares - Servicio Técnico de Celulares. Todos los derechos reservados.</p>
+            <div class="socials">
+                <a href="https://www.instagram.com/clash_celus/"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/5493585167341?text=Hola!%20Necesito%20presupuesto%20para%20mi%20celular" class="whatsapp-float" target="_blank" aria-label="Chat en WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <a href="https://www.instagram.com/clash_celus/" class="btn-instagram-float" target="_blank" rel="noopener noreferrer" aria-label="Seguinos en Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+<a href="https://www.instagram.com/clash_celus/" class="btn-instagram-float" target="_blank" rel="noopener noreferrer" aria-label="Seguinos en Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+</body>
+</html>
